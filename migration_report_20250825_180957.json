@@ -1,0 +1,168 @@
+{
+  "migration_date": "2025-08-25T18:09:57.319448",
+  "config": {
+    "gitlab_url": "https://gitlab.comp.dkit.ie",
+    "gitlab_user_or_group": "D00262961",
+    "migration_type": "user",
+    "github_username": "ricardoandaluzsinisterra",
+    "dry_run": true,
+    "migrate_issues": false,
+    "migrate_wiki": false,
+    "skip_forks": true,
+    "private_repos": true,
+    "rate_limit_delay": 1,
+    "max_retries": 3,
+    "work_dir": "./temp_clones"
+  },
+  "summary": {
+    "total": 12,
+    "successful": 12,
+    "failed": 0
+  },
+  "results": [
+    {
+      "repo_name": "Address App Lab",
+      "gitlab_id": 1497,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Address App Lab.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.003998756408691406
+    },
+    {
+      "repo_name": "Algorithms",
+      "gitlab_id": 1442,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Algorithms.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.0041790008544921875
+    },
+    {
+      "repo_name": "Data Structures",
+      "gitlab_id": 1500,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Data Structures.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.004248619079589844
+    },
+    {
+      "repo_name": "Depl-CD",
+      "gitlab_id": 1355,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Depl-CD.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.004511117935180664
+    },
+    {
+      "repo_name": "Depl-CI",
+      "gitlab_id": 1356,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Depl-CI.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.004093170166015625
+    },
+    {
+      "repo_name": "k8s-lab2",
+      "gitlab_id": 1060,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/k8s-lab2.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.005845308303833008
+    },
+    {
+      "repo_name": "kafka-lab",
+      "gitlab_id": 1352,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/kafka-lab.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.003766298294067383
+    },
+    {
+      "repo_name": "lab-3-solutions",
+      "gitlab_id": 1340,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/lab-3-solutions.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.005061149597167969
+    },
+    {
+      "repo_name": "Macro App",
+      "gitlab_id": 1899,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Macro App.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.007268667221069336
+    },
+    {
+      "repo_name": "os_labs",
+      "gitlab_id": 1098,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/os_labs.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.0042934417724609375
+    },
+    {
+      "repo_name": "Own Website",
+      "gitlab_id": 1444,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/Own Website.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.004081010818481445
+    },
+    {
+      "repo_name": "wavdio",
+      "gitlab_id": 1108,
+      "success": true,
+      "error_message": null,
+      "github_url": "https://github.com/ricardoandaluzsinisterra/wavdio.git",
+      "branches_count": 0,
+      "tags_count": 0,
+      "commits_count": 0,
+      "issues_migrated": 0,
+      "duration_seconds": 0.00461888313293457
+    }
+  ]
+}

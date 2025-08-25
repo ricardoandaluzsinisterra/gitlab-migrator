@@ -1,0 +1,19 @@
+# Ignore files that shouldn't be copied to Docker image
+.git
+.gitignore
+.env
+reports/
+temp_clones/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+# Allow README.md to be copied
+!README.md

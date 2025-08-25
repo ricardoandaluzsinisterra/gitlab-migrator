@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  gitlab-migrator:
+    build: .
+    container_name: gitlab-to-github-migrator
+    volumes:
+      # Mount the .env file for configuration
+      - ./.env:/app/.env:ro
+      # Mount a directory for migration reports (optional)
+      - ./reports:/app/reports
+    environment:
+      # These can be overridden by the .env file
+      - WORK_DIR=/app/temp_clones
+    # Remove the default command so we can run interactively
+    command: tail -f /dev/null
+    # For interactive usage
+    stdin_open: true
+    tty: true
+
+  # Alternative service for one-off migrations
+  gitlab-migrator-oneshot:
+    build: .
+    volumes:
+      - ./.env:/app/.env:ro
+      - ./reports:/app/reports
+    environment:
+      - WORK_DIR=/app/temp_clones
+    profiles:
+      - oneshot
+    # This will run the migration immediately
+    command: python migrate.py
